@@ -1,0 +1,108 @@
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 20px;
+    margin: 0;
+    justify-content: space-between; 
+}
+
+h1 {
+    color: #333;
+    margin-top: 80px;
+    font-size: 50px;
+}
+
+.section {
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 20px;
+    width: 90%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#my-panel {
+    height: 400px;
+    max-height: 400px;
+        overflow-y: auto;
+    background-color: #eee;
+    flex-direction: column;
+    align-items: center;
+    color: #888;
+    font-size: 1.1em;
+    padding: 10px;
+}
+
+.controls-bottom {
+    display: flex; 
+    flex-direction: row;
+    align-items: center;
+    width: 90%; 
+}
+
+.quantity-class {
+    margin: 15px 20px;
+    padding: 12px 20px;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+#quantity-checker {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 60%;
+}
+
+#check-quantity-button{
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 10px;
+    border-radius: 4px;
+    width: 30%;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    margin-left: 5px;
+}
+
+.response-row { 
+    cursor: pointer;
+    transition: transform .25s ease, opacity .25s ease;
+    border-bottom: 1px solid #ddd;
+    word-wrap: break-word; 
+}
+
+.response-row.removing {
+    opacity: 0;
+    transform: translateY(-20px);
+}
+
+@media (max-width: 768px) {
+    .section, .quantity-class, .controls-bottom {
+        width: 100%;
+        max-width: none;
+    }
+}
+
+.delete-button:hover {
+    background-color: #f55565;
+}
+
+.go-there-button:hover {
+    background-color: #23c83e;
+}
+
+#go-back-button:hover {
+    background-color: #23c83e;
+}
+
+#check-quantity-button:hover {
+    background-color: #12c3e2;
+}
